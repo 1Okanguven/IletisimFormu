@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using IletisimFormu.Models;
 using IletisimFormu;
-using Microsoft.EntityFrameworkCore; // Bunu ekledik, hata vermesin diye
+using Microsoft.EntityFrameworkCore; 
 
 namespace IletisimFormu.Controllers
 {
@@ -38,8 +38,7 @@ namespace IletisimFormu.Controllers
         [HttpGet]
         public IActionResult Listele()
         {
-            // İŞTE ÇÖZÜM BURADA:
-            // Veritabanından listeyi çekip View parantezinin içine koyuyoruz.
+           
             var mesajlar = _context.ContactMessages.OrderByDescending(x => x.CreatedAt).ToList();
 
             return View(mesajlar);

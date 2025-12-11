@@ -4,10 +4,10 @@
 
 namespace IletisimFormu.Migrations
 {
-    /// <inheritdoc />
+  
     public partial class TelefonDepartmanEkle : Migration
     {
-        /// <inheritdoc />
+       
         protected override void Up(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.AddColumn<string>(
@@ -25,7 +25,7 @@ namespace IletisimFormu.Migrations
                 defaultValue: "");
         }
 
-        /// <inheritdoc />
+       
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropColumn(
